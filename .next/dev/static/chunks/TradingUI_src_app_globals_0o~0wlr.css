@@ -1,0 +1,381 @@
+/* [project]/TradingUI/src/app/globals.css [app-client] (css) */
+:root {
+  --bg: #070e1a;
+  --panel: #121f36;
+  --line: #243657;
+  --text: #edf2ff;
+  --muted: #9eb0d4;
+  --up: #22c55e;
+  --up-strong: #16a34a;
+  --down: #fb7185;
+  --down-strong: #e11d48;
+  --flat: #cbd5e1;
+  --blue: #60a5fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif;
+}
+
+.page {
+  min-height: 100vh;
+}
+
+.topbar {
+  z-index: 5;
+  border-bottom: 1px solid var(--line);
+  background: #070e1af2;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  display: flex;
+  position: sticky;
+  top: 0;
+}
+
+.brand {
+  align-items: center;
+  gap: 10px;
+  display: flex;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+h2 {
+  margin: 0 0 8px;
+  font-size: .98rem;
+}
+
+.badge {
+  color: #fcd34d;
+  border: 1px solid #f59e0b;
+  border-radius: 999px;
+  padding: 3px 8px;
+  font-size: .72rem;
+}
+
+.chip-row {
+  flex-wrap: wrap;
+  gap: 8px;
+  display: flex;
+}
+
+.chip {
+  border: 1px solid var(--line);
+  background: #0e1930;
+  border-radius: 8px;
+  gap: 6px;
+  padding: 5px 8px;
+  font-size: .8rem;
+  display: inline-flex;
+}
+
+.grid {
+  grid-template-columns: 1fr 1.4fr 1fr;
+  gap: 12px;
+  padding: 12px;
+  display: grid;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.watch-add {
+  gap: 8px;
+  margin-bottom: 8px;
+  display: flex;
+}
+
+input, button {
+  border: 1px solid var(--line);
+  color: var(--text);
+  background: #0e1930;
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+
+input {
+  flex: 1;
+}
+
+button {
+  cursor: pointer;
+}
+
+button.active {
+  border-color: #60a5fa;
+}
+
+.stack {
+  flex-direction: column;
+  gap: 10px;
+  display: flex;
+}
+
+.tabs {
+  gap: 6px;
+  margin-bottom: 8px;
+  display: flex;
+}
+
+.row {
+  border: 1px solid var(--line);
+  background: #0d162a;
+  border-radius: 8px;
+  margin-bottom: 7px;
+  padding: 8px;
+}
+
+.row-main {
+  justify-content: space-between;
+  display: flex;
+}
+
+.tag-cloud {
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+  display: flex;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: .82rem;
+}
+
+.tag {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  margin-top: 5px;
+  padding: 2px 7px;
+  font-size: .74rem;
+  display: inline-block;
+}
+
+.tag-soft {
+  background: #60a5fa14;
+}
+
+.zone-support {
+  color: #34d399;
+}
+
+.zone-resistance {
+  color: #fda4af;
+}
+
+.zone-mid {
+  color: #cbd5e1;
+}
+
+.impact-high {
+  color: #f43f5e;
+}
+
+.impact-medium {
+  color: #f59e0b;
+}
+
+.impact-low {
+  color: #22c55e;
+}
+
+.iv-cheap {
+  color: #34d399;
+}
+
+.iv-fair {
+  color: #cbd5e1;
+}
+
+.iv-elevated {
+  color: #f59e0b;
+}
+
+.iv-expensive {
+  color: #fb7185;
+}
+
+.chg-strong-up {
+  color: var(--up-strong);
+  font-weight: 700;
+}
+
+.chg-up {
+  color: var(--up);
+}
+
+.chg-flat {
+  color: var(--flat);
+}
+
+.chg-down {
+  color: var(--down);
+}
+
+.chg-strong-down {
+  color: var(--down-strong);
+  font-weight: 700;
+}
+
+.heat-up {
+  background: linear-gradient(90deg, #22c55e1a, #0d162a00);
+}
+
+.heat-up-strong {
+  background: linear-gradient(90deg, #22c55e2e, #0d162a00);
+  border-color: #22c55e38;
+}
+
+.heat-down {
+  background: linear-gradient(90deg, #fb71851a, #0d162a00);
+}
+
+.heat-down-strong {
+  background: linear-gradient(90deg, #e11d482e, #0d162a00);
+  border-color: #e11d483d;
+}
+
+.heat-flat {
+  background: #0d162ab8;
+}
+
+.sent-bull {
+  color: var(--up);
+  font-weight: 700;
+}
+
+.sent-bear {
+  color: var(--down);
+  font-weight: 700;
+}
+
+.sent-neutral {
+  color: var(--flat);
+}
+
+.sev-high {
+  border-color: #e11d488c;
+  box-shadow: inset 0 0 0 1px #e11d481a;
+}
+
+.sev-med {
+  border-color: #f59e0b8c;
+  box-shadow: inset 0 0 0 1px #f59e0b1a;
+}
+
+.sev-low {
+  border-color: #60a5fa73;
+}
+
+.panel-split {
+  grid-template-columns: 1.6fr 1fr;
+  gap: 12px;
+  display: grid;
+}
+
+.panel-sub {
+  flex-direction: column;
+  gap: 10px;
+  display: flex;
+}
+
+.tv-wrap iframe {
+  border: 1px solid var(--line);
+  background: #0b1426;
+  border-radius: 10px;
+  width: 100%;
+  min-height: 420px;
+}
+
+.sr-bar {
+  border: 1px solid var(--line);
+  background: #0b1426;
+  border-radius: 999px;
+  height: 16px;
+  position: relative;
+  overflow: hidden;
+}
+
+.sr-dot {
+  background: var(--blue);
+  border-radius: 6px;
+  width: 10px;
+  height: 24px;
+  position: absolute;
+  top: -4px;
+  box-shadow: inset 0 0 0 1px #60a5fa59;
+}
+
+.table-wrap {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: auto;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: .82rem;
+}
+
+th, td {
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+  padding: 8px;
+}
+
+.card-grid {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 10px;
+  display: grid;
+}
+
+.card {
+  border: 1px solid var(--line);
+  background: #0d162ad1;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.link-btn {
+  border: 1px solid var(--line);
+  color: var(--text);
+  background: #60a5fa1a;
+  border-radius: 10px;
+  width: fit-content;
+  padding: 8px 10px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.link-btn:hover {
+  background: #60a5fa2e;
+}
+
+.mt {
+  margin-top: 12px;
+}
+
+@media (max-width: 1080px) {
+  .grid, .panel-split {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*# sourceMappingURL=TradingUI_src_app_globals_0o~0wlr.css.map*/
